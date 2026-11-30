@@ -40,7 +40,7 @@
 <!-- PROJECTS:START -->
 | Project | Description | Language | ⭐ | Updated |
 |---|---|---|:-:|---|
-| [**Forge**](https://github.com/shanshantanusingh113-max/Forge) | — | HTML | 0 | 28d ago |
+| [**Forge**](https://github.com/shanshantanusingh113-max/Forge) | — | HTML | 0 | 29d ago |
 | [**shantanu-ai-craft-74b8b692**](https://github.com/shanshantanusingh113-max/shantanu-ai-craft-74b8b692) | — | TypeScript | 1 | 1mo ago |
 | [**sentineliq**](https://github.com/shanshantanusingh113-max/sentineliq) · [demo](https://sentineliq-gold.vercel.app) | — | JavaScript | 0 | 1mo ago |
 | [**allotment-atlas**](https://github.com/shanshantanusingh113-max/allotment-atlas) | — | JavaScript | 1 | 1mo ago |
@@ -56,11 +56,11 @@
 | [**child-dev-intelligence**](https://github.com/shanshantanusingh113-max/child-dev-intelligence) | — | TypeScript | 0 | 3mo ago |
 | [**Hacklt**](https://github.com/shanshantanusingh113-max/Hacklt) | — | JavaScript | 0 | 3mo ago |
 | [**airiq-city**](https://github.com/shanshantanusingh113-max/airiq-city) | AI powered urban air quality intelligence for smart city intervention | — | 0 | 4mo ago |
-| [**HealthConnect-AI**](https://github.com/shanshantanusingh113-max/HealthConnect-AI) | AI-powered responsive healthcare platform prototype for connected, accessible and preventive care | HTML | 0 | 4mo ago |
+| [**HealthConnect-AI**](https://github.com/shanshantanusingh113-max/HealthConnect-AI) | AI-powered responsive healthcare platform prototype for connected, accessible and preventive care | HTML | 0 | 5mo ago |
 | [**muleshield**](https://github.com/shanshantanusingh113-max/muleshield) | — | JavaScript | 0 | 6mo ago |
 | [**Codebase-Cartographer**](https://github.com/shanshantanusingh113-max/Codebase-Cartographer) | — | Python | 0 | 6mo ago |
 | [**face-attendance-app**](https://github.com/shanshantanusingh113-max/face-attendance-app) | — | JavaScript | 0 | 6mo ago |
-| [**HeyConvo**](https://github.com/shanshantanusingh113-max/HeyConvo) · [demo](https://hey-convo.vercel.app) | — | JavaScript | 0 | 7mo ago |
+| [**HeyConvo**](https://github.com/shanshantanusingh113-max/HeyConvo) · [demo](https://hey-convo.vercel.app) | — | JavaScript | 0 | 8mo ago |
 | [**Pdf-to-audiobook**](https://github.com/shanshantanusingh113-max/Pdf-to-audiobook) | — | Python | 0 | 8mo ago |
 | [**report**](https://github.com/shanshantanusingh113-max/report) | — | — | 0 | 8mo ago |
 <!-- PROJECTS:END -->
