@@ -52,8 +52,8 @@
 | [**sih26067-samudra**](https://github.com/shanshantanusingh113-max/sih26067-samudra) | SAMUDRA - SIH26067 web-based interactive 3D ocean data visualization platform (INCOIS): WOA23 fields + Argo/Glider/BGC observations + HYCOM currents | TypeScript | 0 | 3mo ago |
 | [**Echo-hertiage**](https://github.com/shanshantanusingh113-max/Echo-hertiage) | — | JavaScript | 0 | 3mo ago |
 | [**child-devlop-2**](https://github.com/shanshantanusingh113-max/child-devlop-2) | — | TypeScript | 0 | 3mo ago |
-| [**portfolio**](https://github.com/shanshantanusingh113-max/portfolio) | — | TypeScript | 0 | 3mo ago |
-| [**child-dev-intelligence**](https://github.com/shanshantanusingh113-max/child-dev-intelligence) | — | TypeScript | 0 | 3mo ago |
+| [**portfolio**](https://github.com/shanshantanusingh113-max/portfolio) | — | TypeScript | 0 | 4mo ago |
+| [**child-dev-intelligence**](https://github.com/shanshantanusingh113-max/child-dev-intelligence) | — | TypeScript | 0 | 4mo ago |
 | [**Hacklt**](https://github.com/shanshantanusingh113-max/Hacklt) | — | JavaScript | 0 | 4mo ago |
 | [**airiq-city**](https://github.com/shanshantanusingh113-max/airiq-city) | AI powered urban air quality intelligence for smart city intervention | — | 0 | 5mo ago |
 | [**HealthConnect-AI**](https://github.com/shanshantanusingh113-max/HealthConnect-AI) | AI-powered responsive healthcare platform prototype for connected, accessible and preventive care | HTML | 0 | 5mo ago |
