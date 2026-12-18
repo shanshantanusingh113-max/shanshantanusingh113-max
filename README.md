@@ -50,7 +50,7 @@
 | [**jansetu-ai**](https://github.com/shanshantanusingh113-max/jansetu-ai) | JanSetu AI - Multilingual citizen grievance routing system (React + FastAPI + ML) with the Corsair Edition animated design | JavaScript | 0 | 3mo ago |
 | [**shantanu-ai-craft**](https://github.com/shanshantanusingh113-max/shantanu-ai-craft) | — | TypeScript | 1 | 3mo ago |
 | [**sih26067-samudra**](https://github.com/shanshantanusingh113-max/sih26067-samudra) | SAMUDRA - SIH26067 web-based interactive 3D ocean data visualization platform (INCOIS): WOA23 fields + Argo/Glider/BGC observations + HYCOM currents | TypeScript | 0 | 3mo ago |
-| [**Echo-hertiage**](https://github.com/shanshantanusingh113-max/Echo-hertiage) | — | JavaScript | 0 | 3mo ago |
+| [**Echo-hertiage**](https://github.com/shanshantanusingh113-max/Echo-hertiage) | — | JavaScript | 0 | 4mo ago |
 | [**child-devlop-2**](https://github.com/shanshantanusingh113-max/child-devlop-2) | — | TypeScript | 0 | 4mo ago |
 | [**portfolio**](https://github.com/shanshantanusingh113-max/portfolio) | — | TypeScript | 0 | 4mo ago |
 | [**child-dev-intelligence**](https://github.com/shanshantanusingh113-max/child-dev-intelligence) | — | TypeScript | 0 | 4mo ago |
